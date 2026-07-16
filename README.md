@@ -248,22 +248,22 @@ Based on the analysis, a bike-sharing company could:
 
 ---
 
-## 🎓 Relevance to ITAO 552
 
-This project demonstrates preparation in several areas covered by  
-**ITAO 552 – Predictive Analytics for Business and Big Data**.
+## Relevant Predictive Analytics Competencies
 
-| ITAO 552 Competency | Evidence in This Project |
+This project demonstrates practical experience with several business analytics competencies:
+
+| Competency | Evidence in This Project |
 |---|---|
-| Business-problem identification | Defined bike-demand planning as an operational problem |
-| Full analytics lifecycle | Connected the business problem, data, analysis, and decision |
+| Business problem definition | Framed bike-rental demand as an operational planning problem |
+| Analytics lifecycle | Connected the business problem, data, analysis, interpretation, and decision |
 | Data preparation | Created variables, validated data, and checked missing values |
 | Data visualization | Used histograms, bar charts, boxplots, and diagnostic plots |
-| Regression analysis | Developed a multivariable General Linear Model |
+| Regression analysis | Developed and interpreted a multivariable General Linear Model |
 | Real-data analysis | Analyzed 731 daily bike-sharing observations |
 | Statistical software | Conducted the analysis using SAS |
-| Model interpretation | Interpreted significance, predictor direction, and model performance |
-| Business impact | Converted analytical findings into operational recommendations |
+| Model interpretation | Evaluated significance, predictor direction, residuals, and model performance |
+| Business impact | Converted findings into capacity, staffing, and redistribution recommendations |
 
 ---
 
